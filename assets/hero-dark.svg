@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Lasckuer — Local-First Dev Tools, AI-IDE Enhancements and Windows Craft">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070A12"/>
+      <stop offset="52%" stop-color="#0D1322"/>
+      <stop offset="100%" stop-color="#080C16"/>
+    </linearGradient>
+    <linearGradient id="prismLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#38BDF8" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.95"/>
+      <stop offset="78%" stop-color="#34D399" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="60%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#A5B4FC"/>
+    </linearGradient>
+    <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="16%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRight" cx="84%" cy="76%" r="46%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowEmerald" cx="72%" cy="18%" r="36%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="scanBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" opacity="0.38"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="1198" height="318" rx="20"/>
+    </clipPath>
+    <style>
+      .pulse-dot { animation: pulseLed 2.6s ease-in-out infinite; }
+      .pulse-ring { animation: pulseRing 2.6s ease-out infinite; transform-origin: 44px 29px; }
+      .glow-breathe { animation: breathe 6.5s ease-in-out infinite; }
+      .blink-cursor { animation: blink 1.15s steps(2, start) infinite; }
+      .scan-line { animation: sweep 7s linear infinite; }
+      .wave-flow { stroke-dasharray: 12 8; animation: dashFlow 3.6s linear infinite; }
+      @keyframes pulseLed {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.45; }
+      }
+      @keyframes pulseRing {
+        0% { opacity: 0.7; transform: scale(1); }
+        100% { opacity: 0; transform: scale(2.4); }
+      }
+      @keyframes breathe {
+        0%, 100% { opacity: 0.85; }
+        50% { opacity: 1; }
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes sweep {
+        0% { transform: translateX(-300px); opacity: 0; }
+        12% { opacity: 0.9; }
+        88% { opacity: 0.9; }
+        100% { transform: translateX(1220px); opacity: 0; }
+      }
+      @keyframes dashFlow {
+        to { stroke-dashoffset: -40; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#dotGrid)"/>
+    <rect class="glow-breathe" width="1200" height="320" fill="url(#glowLeft)"/>
+    <rect class="glow-breathe" width="1200" height="320" fill="url(#glowRight)"/>
+    <rect width="1200" height="320" fill="url(#glowEmerald)"/>
+
+    <!-- Top Cockpit HUD Bar -->
+    <rect x="0" y="0" width="1200" height="58" fill="#0A0F1C" fill-opacity="0.72"/>
+    <line x1="0" y1="58" x2="1200" y2="58" stroke="#1E293B" stroke-width="1"/>
+    <rect class="scan-line" x="0" y="57" width="260" height="2" fill="url(#scanBeam)"/>
+
+    <!-- Left HUD Status -->
+    <circle class="pulse-ring" cx="44" cy="29" r="5" fill="none" stroke="#22C55E" stroke-width="1.5"/>
+    <circle class="pulse-dot" cx="44" cy="29" r="4.5" fill="#22C55E"/>
+    <text x="62" y="34" fill="#CBD5E1" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="12.5" font-weight="600" letter-spacing="0.8">LOCAL-FIRST COCKPIT // 0 TELEMETRY</text>
+
+    <!-- Right HUD Telemetry Pills -->
+    <g font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="600">
+      <rect x="802" y="16" width="110" height="26" rx="7" fill="#111827" stroke="#1E293B"/>
+      <text x="857" y="33" text-anchor="middle" fill="#94A3B8">KZ · UTC+5</text>
+
+      <rect x="922" y="16" width="128" height="26" rx="7" fill="#0B1F1A" stroke="#10B981" stroke-opacity="0.45"/>
+      <text x="986" y="33" text-anchor="middle" fill="#6EE7B7">SHA-256 VERIFIED</text>
+
+      <rect x="1060" y="16" width="94" height="26" rx="7" fill="#131B2E" stroke="#38BDF8" stroke-opacity="0.45"/>
+      <text x="1107" y="33" text-anchor="middle" fill="#7DD3FC">MIT · OSS</text>
+    </g>
+
+    <!-- Main Identity Block (Left) -->
+    <g transform="translate(46 92)">
+      <rect x="0" y="0" width="76" height="76" rx="18" fill="#0F172A" stroke="url(#logoGrad)" stroke-width="2"/>
+      <rect x="6" y="6" width="64" height="64" rx="13" fill="url(#logoGrad)" fill-opacity="0.12"/>
+      <path d="M25 20 V54 H53" fill="none" stroke="#38BDF8" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <polygon points="48,18 57,27 48,36 39,27" fill="#34D399" fill-opacity="0.92"/>
+    </g>
+
+    <!-- Name & Handle -->
+    <text x="142" y="138" fill="url(#titleGrad)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="48" font-weight="800" letter-spacing="-1.2">Lasckuer</text>
+    <rect x="358" y="108" width="94" height="28" rx="8" fill="#131C31" stroke="#2A3A5A"/>
+    <text x="405" y="126.5" text-anchor="middle" fill="#7DD3FC" font-family="'JetBrains Mono', Consolas, monospace" font-size="13" font-weight="600">@Lasckk</text>
+
+    <!-- Crisp Universal Subtitle -->
+    <text x="144" y="170" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="16.5" font-weight="500">
+      Local-first dev tools · AI-IDE · Windows · Broadcast
+    </text>
+
+    <!-- Terminal command line accent -->
+    <g transform="translate(46 206)">
+      <rect x="0" y="0" width="650" height="42" rx="10" fill="#0A0F1A" stroke="#1E293B"/>
+      <text x="18" y="26" fill="#38BDF8" font-family="'JetBrains Mono', Consolas, monospace" font-size="13.5" font-weight="700">$</text>
+      <text x="36" y="26" fill="#E2E8F0" font-family="'JetBrains Mono', Consolas, monospace" font-size="13.5">lasckuer --principles</text>
+      <text x="218" y="26" fill="#64748B" font-family="'JetBrains Mono', Consolas, monospace" font-size="13.5">=&gt;</text>
+      <text x="246" y="26" fill="#34D399" font-family="'JetBrains Mono', Consolas, monospace" font-size="13.5">0 bloat · 0 cloud lock-in · 1-click rollback</text>
+      <rect class="blink-cursor" x="614" y="14" width="8" height="15" rx="1.5" fill="#38BDF8"/>
+    </g>
+
+    <!-- Right Decorative Optical Telemetry Mini-Card -->
+    <g transform="translate(730 86)">
+      <rect x="0" y="0" width="424" height="196" rx="16" fill="#0A101D" fill-opacity="0.88" stroke="#1E293B" stroke-width="1.2"/>
+      <circle cx="20" cy="22" r="4.5" fill="#EF4444" opacity="0.85"/>
+      <circle cx="36" cy="22" r="4.5" fill="#F59E0B" opacity="0.85"/>
+      <circle cx="52" cy="22" r="4.5" fill="#22C55E" opacity="0.85"/>
+      <text x="72" y="26" fill="#64748B" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" font-weight="600">build-manifest.json</text>
+      <line x1="0" y1="40" x2="424" y2="40" stroke="#1E293B" stroke-width="1"/>
+
+      <g font-family="'JetBrains Mono', Consolas, monospace" font-size="12.5">
+        <text x="20" y="64" fill="#64748B">01</text>
+        <text x="46" y="64" fill="#818CF8">"focus"</text>
+        <text x="102" y="64" fill="#64748B">:</text>
+        <text x="114" y="64" fill="#E2E8F0">["AI-IDE", "Windows", "vMix"],</text>
+
+        <text x="20" y="88" fill="#64748B">02</text>
+        <text x="46" y="88" fill="#818CF8">"stack"</text>
+        <text x="102" y="88" fill="#64748B">:</text>
+        <text x="114" y="88" fill="#7DD3FC">["JS/TS", "C#", "Electron", "Py"],</text>
+
+        <text x="20" y="112" fill="#64748B">03</text>
+        <text x="46" y="112" fill="#818CF8">"telemetry"</text>
+        <text x="132" y="112" fill="#64748B">:</text>
+        <text x="144" y="112" fill="#34D399">false</text>
+        <text x="184" y="112" fill="#64748B">, // strictly local</text>
+
+        <text x="20" y="136" fill="#64748B">04</text>
+        <text x="46" y="136" fill="#818CF8">"install"</text>
+        <text x="117" y="136" fill="#64748B">:</text>
+        <text x="129" y="136" fill="#FBBF24">"1-command · SHA-256"</text>
+      </g>
+
+      <path class="wave-flow" d="M20 170 Q 75 152, 130 170 T 240 170 T 350 170 T 404 166" fill="none" stroke="url(#prismLine)" stroke-width="2" stroke-linecap="round"/>
+    </g>
+
+    <rect x="46" y="294" width="1108" height="2" rx="1" fill="url(#prismLine)" opacity="0.8"/>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="318" rx="20" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+</svg>
