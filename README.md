@@ -19,7 +19,7 @@
 </p>
 
 <p>
-  Привет, я <b>Lasckuer</b> (<code>@Lasckk</code>). Делаю лёгкие локальные инструменты для разработчиков, <b>AI-IDE</b>, <b>Windows</b> и эфирного софта.<br />
+  Привет, я <b>Lasckuer</b> (<code>@Lasckk</code>). Делаю лёгкие локальные инструменты для разработчиков, <b>AI-IDE</b>, <b>Windows</b>.<br />
   Люблю чистую архитектуру, нативный UX, ноль фоновой телеметрии и понятный откат в одну команду.
 </p>
 
@@ -69,12 +69,3 @@
 </table>
 
 <br />
-
-## 🛠️ Технологический стек
-
-| Направление | Инструменты |
-| :--- | :--- |
-| **Языки** | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=0F172A) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white) |
-| **Desktop & AI-IDE** | ![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![.NET](https://img.shields.io/badge/.NET%20%2F%20WPF-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![Win32](https://img.shields.io/badge/Win32%20DWM%20API-0078D4?style=flat-square&logo=windows11&logoColor=white) ![LLM Tools](https://img.shields.io/badge/AI%20%2F%20LLM%20Tooling-0EA5E9?style=flat-square&logo=google&logoColor=white) |
-| **Web & Media** | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![SVG](https://img.shields.io/badge/Canvas2D%20%2F%20SVG-818CF8?style=flat-square) ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white) ![yt-dlp](https://img.shields.io/badge/yt--dlp-EF4444?style=flat-square) |
-| **Инфраструктура** | ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![SHA-256](https://img.shields.io/badge/SHA--256%20%26%20CSP-10B981?style=flat-square) |
